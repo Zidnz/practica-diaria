@@ -1,0 +1,26 @@
+name: Pruebas
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Correr ejercicios resueltos
+        run: pytest -q -rA | tee salida.txt; exit ${PIPESTATUS[0]}
+      - name: Resumen
+        if: always()
+        run: |
+          {
+            echo "### Progreso"
+            echo ""
+            echo "Resueltos: $(grep -c '^PASSED' salida.txt || true) de 30"
+          } >> "$GITHUB_STEP_SUMMARY"

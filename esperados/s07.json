@@ -1,0 +1,40 @@
+{
+ "columnas": [
+  "vendedor",
+  "pedidos",
+  "cancelados",
+  "tasa_cancelacion"
+ ],
+ "filas": [
+  [
+   "Diego",
+   122,
+   22,
+   18.0
+  ],
+  [
+   "Elena",
+   136,
+   20,
+   14.7
+  ],
+  [
+   "Bruno",
+   134,
+   19,
+   14.2
+  ],
+  [
+   "Carla",
+   149,
+   13,
+   8.7
+  ],
+  [
+   "Ana",
+   165,
+   9,
+   5.5
+  ]
+ ]
+}

@@ -1,0 +1,202 @@
+[
+ {
+  "id": "s01",
+  "tipo": "sql",
+  "titulo": "Clientes por ciudad",
+  "archivo": "soluciones/s01.sql"
+ },
+ {
+  "id": "e01",
+  "tipo": "estadistica",
+  "titulo": "Tendencia central a mano",
+  "archivo": "soluciones/e01.py",
+  "funcion": "tendencia_central"
+ },
+ {
+  "id": "p01",
+  "tipo": "python",
+  "titulo": "Limpiar nombres de columnas",
+  "archivo": "soluciones/p01.py",
+  "funcion": "limpiar_columnas"
+ },
+ {
+  "id": "s02",
+  "tipo": "sql",
+  "titulo": "Ingreso total entregado",
+  "archivo": "soluciones/s02.sql"
+ },
+ {
+  "id": "e02",
+  "tipo": "estadistica",
+  "titulo": "Dispersión a mano",
+  "archivo": "soluciones/e02.py",
+  "funcion": "dispersion"
+ },
+ {
+  "id": "p02",
+  "tipo": "python",
+  "titulo": "Montos de texto a número",
+  "archivo": "soluciones/p02.py",
+  "funcion": "montos_a_numero"
+ },
+ {
+  "id": "s03",
+  "tipo": "sql",
+  "titulo": "Top 5 productos",
+  "archivo": "soluciones/s03.sql"
+ },
+ {
+  "id": "e03",
+  "tipo": "estadistica",
+  "titulo": "Outliers con IQR",
+  "archivo": "soluciones/e03.py",
+  "funcion": "outliers_iqr"
+ },
+ {
+  "id": "p03",
+  "tipo": "python",
+  "titulo": "Quedarse con el registro más reciente",
+  "archivo": "soluciones/p03.py",
+  "funcion": "ultimo_registro"
+ },
+ {
+  "id": "s04",
+  "tipo": "sql",
+  "titulo": "Clientes sin compras",
+  "archivo": "soluciones/s04.sql"
+ },
+ {
+  "id": "e04",
+  "tipo": "estadistica",
+  "titulo": "Z-scores",
+  "archivo": "soluciones/e04.py",
+  "funcion": "zscores"
+ },
+ {
+  "id": "p04",
+  "tipo": "python",
+  "titulo": "Tabla pivote de ventas",
+  "archivo": "soluciones/p04.py",
+  "funcion": "pivote_ventas"
+ },
+ {
+  "id": "s05",
+  "tipo": "sql",
+  "titulo": "Ingreso mensual 2025",
+  "archivo": "soluciones/s05.sql"
+ },
+ {
+  "id": "e05",
+  "tipo": "estadistica",
+  "titulo": "Correlación de Pearson",
+  "archivo": "soluciones/e05.py",
+  "funcion": "pearson"
+ },
+ {
+  "id": "p05",
+  "tipo": "python",
+  "titulo": "Pedidos huérfanos",
+  "archivo": "soluciones/p05.py",
+  "funcion": "pedidos_huerfanos"
+ },
+ {
+  "id": "s06",
+  "tipo": "sql",
+  "titulo": "Ticket promedio por segmento",
+  "archivo": "soluciones/s06.sql"
+ },
+ {
+  "id": "e06",
+  "tipo": "estadistica",
+  "titulo": "Intervalo de confianza de la media",
+  "archivo": "soluciones/e06.py",
+  "funcion": "ic_media"
+ },
+ {
+  "id": "p06",
+  "tipo": "python",
+  "titulo": "Imputar con la mediana del grupo",
+  "archivo": "soluciones/p06.py",
+  "funcion": "imputar_mediana_grupo"
+ },
+ {
+  "id": "s07",
+  "tipo": "sql",
+  "titulo": "Cancelaciones por vendedor",
+  "archivo": "soluciones/s07.sql"
+ },
+ {
+  "id": "e07",
+  "tipo": "estadistica",
+  "titulo": "Prueba A/B de proporciones",
+  "archivo": "soluciones/e07.py",
+  "funcion": "prueba_ab"
+ },
+ {
+  "id": "p07",
+  "tipo": "python",
+  "titulo": "Promedio móvil por tienda",
+  "archivo": "soluciones/p07.py",
+  "funcion": "promedio_movil"
+ },
+ {
+  "id": "s08",
+  "tipo": "sql",
+  "titulo": "Top 2 por categoría",
+  "archivo": "soluciones/s08.sql"
+ },
+ {
+  "id": "e08",
+  "tipo": "estadistica",
+  "titulo": "Bootstrap de la mediana",
+  "archivo": "soluciones/e08.py",
+  "funcion": "bootstrap_mediana"
+ },
+ {
+  "id": "p08",
+  "tipo": "python",
+  "titulo": "Outliers por grupo",
+  "archivo": "soluciones/p08.py",
+  "funcion": "marcar_outliers"
+ },
+ {
+  "id": "s09",
+  "tipo": "sql",
+  "titulo": "Crecimiento mes contra mes",
+  "archivo": "soluciones/s09.sql"
+ },
+ {
+  "id": "e09",
+  "tipo": "estadistica",
+  "titulo": "Regresión lineal simple",
+  "archivo": "soluciones/e09.py",
+  "funcion": "regresion_simple"
+ },
+ {
+  "id": "p09",
+  "tipo": "python",
+  "titulo": "Variables de fecha",
+  "archivo": "soluciones/p09.py",
+  "funcion": "features_fecha"
+ },
+ {
+  "id": "s10",
+  "tipo": "sql",
+  "titulo": "Clientes recurrentes",
+  "archivo": "soluciones/s10.sql"
+ },
+ {
+  "id": "e10",
+  "tipo": "estadistica",
+  "titulo": "Bayes y alertas de fraude",
+  "archivo": "soluciones/e10.py",
+  "funcion": "bayes_alerta"
+ },
+ {
+  "id": "p10",
+  "tipo": "python",
+  "titulo": "Baseline con partición temporal",
+  "archivo": "soluciones/p10.py",
+  "funcion": "baseline_temporal"
+ }
+]

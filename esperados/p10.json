@@ -1,0 +1,70 @@
+{
+ "funcion": "baseline_temporal",
+ "casos": [
+  {
+   "args": [
+    {
+     "df": [
+      {
+       "fecha": "2025-01-01",
+       "demanda": 80
+      },
+      {
+       "fecha": "2025-02-01",
+       "demanda": 85
+      },
+      {
+       "fecha": "2025-03-01",
+       "demanda": 90
+      },
+      {
+       "fecha": "2025-04-01",
+       "demanda": 88
+      },
+      {
+       "fecha": "2025-05-01",
+       "demanda": 95
+      },
+      {
+       "fecha": "2025-06-01",
+       "demanda": 100
+      },
+      {
+       "fecha": "2025-07-01",
+       "demanda": 120
+      },
+      {
+       "fecha": "2025-08-01",
+       "demanda": 118
+      },
+      {
+       "fecha": "2025-09-01",
+       "demanda": 105
+      },
+      {
+       "fecha": "2025-10-01",
+       "demanda": 99
+      },
+      {
+       "fecha": "2025-11-01",
+       "demanda": 92
+      },
+      {
+       "fecha": "2025-12-01",
+       "demanda": 140
+      }
+     ]
+    },
+    "fecha",
+    "demanda",
+    "2025-09-01"
+   ],
+   "esperado": {
+    "n_train": 8,
+    "n_test": 4,
+    "prediccion": 97.0,
+    "mae": 14.5
+   }
+  }
+ ]
+}

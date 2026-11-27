@@ -1,0 +1,65 @@
+{
+ "funcion": "pedidos_huerfanos",
+ "casos": [
+  {
+   "args": [
+    {
+     "df": [
+      {
+       "id": 1,
+       "nombre": "A"
+      },
+      {
+       "id": 2,
+       "nombre": "B"
+      },
+      {
+       "id": 4,
+       "nombre": "D"
+      }
+     ]
+    },
+    {
+     "df": [
+      {
+       "pedido_id": 10,
+       "cliente_id": 1
+      },
+      {
+       "pedido_id": 13,
+       "cliente_id": 3
+      },
+      {
+       "pedido_id": 11,
+       "cliente_id": 5
+      },
+      {
+       "pedido_id": 12,
+       "cliente_id": 2
+      },
+      {
+       "pedido_id": 14,
+       "cliente_id": 4
+      }
+     ]
+    }
+   ],
+   "esperado": {
+    "columnas": [
+     "pedido_id",
+     "cliente_id"
+    ],
+    "df": [
+     {
+      "pedido_id": 11,
+      "cliente_id": 5
+     },
+     {
+      "pedido_id": 13,
+      "cliente_id": 3
+     }
+    ]
+   }
+  }
+ ]
+}

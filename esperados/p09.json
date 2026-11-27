@@ -1,0 +1,79 @@
+{
+ "funcion": "features_fecha",
+ "casos": [
+  {
+   "args": [
+    {
+     "df": [
+      {
+       "pedido": 1,
+       "fecha": "2025-01-04"
+      },
+      {
+       "pedido": 2,
+       "fecha": "2025-04-01"
+      },
+      {
+       "pedido": 3,
+       "fecha": "2025-12-31"
+      },
+      {
+       "pedido": 4,
+       "fecha": "2024-02-29"
+      }
+     ]
+    },
+    "fecha"
+   ],
+   "esperado": {
+    "columnas": [
+     "pedido",
+     "fecha",
+     "dia_semana",
+     "es_fin_semana",
+     "mes",
+     "trimestre",
+     "dia_del_anio"
+    ],
+    "df": [
+     {
+      "pedido": 1,
+      "fecha": "2025-01-04",
+      "dia_semana": 5,
+      "es_fin_semana": true,
+      "mes": 1,
+      "trimestre": 1,
+      "dia_del_anio": 4
+     },
+     {
+      "pedido": 2,
+      "fecha": "2025-04-01",
+      "dia_semana": 1,
+      "es_fin_semana": false,
+      "mes": 4,
+      "trimestre": 2,
+      "dia_del_anio": 91
+     },
+     {
+      "pedido": 3,
+      "fecha": "2025-12-31",
+      "dia_semana": 2,
+      "es_fin_semana": false,
+      "mes": 12,
+      "trimestre": 4,
+      "dia_del_anio": 365
+     },
+     {
+      "pedido": 4,
+      "fecha": "2024-02-29",
+      "dia_semana": 3,
+      "es_fin_semana": false,
+      "mes": 2,
+      "trimestre": 1,
+      "dia_del_anio": 60
+     }
+    ]
+   }
+  }
+ ]
+}

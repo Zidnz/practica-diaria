@@ -1,0 +1,40 @@
+{
+ "columnas": [
+  "ciudad",
+  "clientes"
+ ],
+ "filas": [
+  [
+   "CDMX",
+   50
+  ],
+  [
+   "Guadalajara",
+   31
+  ],
+  [
+   "Monterrey",
+   30
+  ],
+  [
+   "Puebla",
+   18
+  ],
+  [
+   "León",
+   15
+  ],
+  [
+   "Mérida",
+   14
+  ],
+  [
+   "Querétaro",
+   13
+  ],
+  [
+   "Tijuana",
+   9
+  ]
+ ]
+}

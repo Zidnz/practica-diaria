@@ -1,0 +1,58 @@
+{
+ "columnas": [
+  "categoria",
+  "nombre",
+  "ingreso",
+  "posicion"
+ ],
+ "filas": [
+  [
+   "Consumible",
+   "Kit de reposición",
+   2421412.31,
+   1
+  ],
+  [
+   "Consumible",
+   "Reactivo coagulante 20L",
+   1851307.22,
+   2
+  ],
+  [
+   "Equipo",
+   "Filtro industrial F500",
+   6175688.87,
+   1
+  ],
+  [
+   "Equipo",
+   "Bomba dosificadora",
+   3342126.55,
+   2
+  ],
+  [
+   "Laboratorio",
+   "Análisis de agua completo",
+   1180160.71,
+   1
+  ],
+  [
+   "Laboratorio",
+   "Muestreo de aire",
+   656427.26,
+   2
+  ],
+  [
+   "Servicio",
+   "Auditoría ambiental",
+   4230665.04,
+   1
+  ],
+  [
+   "Servicio",
+   "Contrato mantenimiento mensual",
+   1931234.81,
+   2
+  ]
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "columnas": [
+  "segmento",
+  "pedidos",
+  "ticket_promedio"
+ ],
+ "filas": [
+  [
+   "Corporativo",
+   266,
+   50493.97
+  ],
+  [
+   "PyME",
+   303,
+   48730.64
+  ],
+  [
+   "Gobierno",
+   31,
+   47430.67
+  ]
+ ]
+}

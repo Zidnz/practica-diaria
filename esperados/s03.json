@@ -1,0 +1,28 @@
+{
+ "columnas": [
+  "nombre",
+  "ingreso"
+ ],
+ "filas": [
+  [
+   "Filtro industrial F500",
+   6175688.87
+  ],
+  [
+   "Auditoría ambiental",
+   4230665.04
+  ],
+  [
+   "Bomba dosificadora",
+   3342126.55
+  ],
+  [
+   "Filtro industrial F200",
+   2790993.32
+  ],
+  [
+   "Kit de reposición",
+   2421412.31
+  ]
+ ]
+}

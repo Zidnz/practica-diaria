@@ -1,0 +1,28 @@
+{
+ "columnas": [
+  "segmento",
+  "clientes_con_compra",
+  "recurrentes",
+  "pct_recurrentes"
+ ],
+ "filas": [
+  [
+   "Corporativo",
+   49,
+   45,
+   91.8
+  ],
+  [
+   "Gobierno",
+   15,
+   12,
+   80.0
+  ],
+  [
+   "PyME",
+   99,
+   83,
+   83.8
+  ]
+ ]
+}

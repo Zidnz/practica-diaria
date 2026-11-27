@@ -1,0 +1,57 @@
+{
+ "funcion": "tendencia_central",
+ "casos": [
+  {
+   "args": [
+    [
+     4,
+     8,
+     6,
+     5,
+     3,
+     8,
+     9,
+     5
+    ]
+   ],
+   "esperado": {
+    "media": 6.0,
+    "mediana": 5.5,
+    "moda": 5
+   }
+  },
+  {
+   "args": [
+    [
+     12.5,
+     7.0,
+     7.0,
+     3.2,
+     10.1
+    ]
+   ],
+   "esperado": {
+    "media": 7.959999999999999,
+    "mediana": 7.0,
+    "moda": 7.0
+   }
+  },
+  {
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "esperado": {
+    "media": 3.5,
+    "mediana": 3.5,
+    "moda": 1
+   }
+  }
+ ]
+}

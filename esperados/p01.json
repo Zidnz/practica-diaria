@@ -1,0 +1,38 @@
+{
+ "funcion": "limpiar_columnas",
+ "casos": [
+  {
+   "args": [
+    {
+     "df": [
+      {
+       " Fecha de Alta ": "2025-01-02",
+       "Monto ($)": 10,
+       "Año-Fiscal": 2025,
+       "Núm. Clientes": 3,
+       "__ID__": 1
+      }
+     ]
+    }
+   ],
+   "esperado": {
+    "columnas": [
+     "fecha_de_alta",
+     "monto",
+     "ano_fiscal",
+     "num_clientes",
+     "id"
+    ],
+    "df": [
+     {
+      "fecha_de_alta": "2025-01-02",
+      "monto": 10,
+      "ano_fiscal": 2025,
+      "num_clientes": 3,
+      "id": 1
+     }
+    ]
+   }
+  }
+ ]
+}

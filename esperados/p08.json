@@ -1,0 +1,132 @@
+{
+ "funcion": "marcar_outliers",
+ "casos": [
+  {
+   "args": [
+    {
+     "df": [
+      {
+       "planta": "Norte",
+       "litros": 100
+      },
+      {
+       "planta": "Norte",
+       "litros": 104
+      },
+      {
+       "planta": "Norte",
+       "litros": 98
+      },
+      {
+       "planta": "Norte",
+       "litros": 101
+      },
+      {
+       "planta": "Norte",
+       "litros": 99
+      },
+      {
+       "planta": "Norte",
+       "litros": 180
+      },
+      {
+       "planta": "Sur",
+       "litros": 400
+      },
+      {
+       "planta": "Sur",
+       "litros": 395
+      },
+      {
+       "planta": "Sur",
+       "litros": 410
+      },
+      {
+       "planta": "Sur",
+       "litros": 180
+      },
+      {
+       "planta": "Sur",
+       "litros": 402
+      },
+      {
+       "planta": "Sur",
+       "litros": 398
+      }
+     ]
+    },
+    "planta",
+    "litros"
+   ],
+   "esperado": {
+    "columnas": [
+     "planta",
+     "litros",
+     "es_outlier"
+    ],
+    "df": [
+     {
+      "planta": "Norte",
+      "litros": 100,
+      "es_outlier": false
+     },
+     {
+      "planta": "Norte",
+      "litros": 104,
+      "es_outlier": false
+     },
+     {
+      "planta": "Norte",
+      "litros": 98,
+      "es_outlier": false
+     },
+     {
+      "planta": "Norte",
+      "litros": 101,
+      "es_outlier": false
+     },
+     {
+      "planta": "Norte",
+      "litros": 99,
+      "es_outlier": false
+     },
+     {
+      "planta": "Norte",
+      "litros": 180,
+      "es_outlier": true
+     },
+     {
+      "planta": "Sur",
+      "litros": 400,
+      "es_outlier": false
+     },
+     {
+      "planta": "Sur",
+      "litros": 395,
+      "es_outlier": false
+     },
+     {
+      "planta": "Sur",
+      "litros": 410,
+      "es_outlier": false
+     },
+     {
+      "planta": "Sur",
+      "litros": 180,
+      "es_outlier": true
+     },
+     {
+      "planta": "Sur",
+      "litros": 402,
+      "es_outlier": false
+     },
+     {
+      "planta": "Sur",
+      "litros": 398,
+      "es_outlier": false
+     }
+    ]
+   }
+  }
+ ]
+}

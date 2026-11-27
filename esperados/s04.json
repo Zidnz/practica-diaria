@@ -1,0 +1,60 @@
+{
+ "columnas": [
+  "id",
+  "nombre"
+ ],
+ "filas": [
+  [
+   17,
+   "Distribuidora Maya 017"
+  ],
+  [
+   28,
+   "Planta Sol 028"
+  ],
+  [
+   40,
+   "Agua Sol 040"
+  ],
+  [
+   42,
+   "Corporativo Valle 042"
+  ],
+  [
+   46,
+   "Grupo Pacífico 046"
+  ],
+  [
+   52,
+   "Industrias Azteca 052"
+  ],
+  [
+   67,
+   "Corporativo Río 067"
+  ],
+  [
+   68,
+   "Servicios Maya 068"
+  ],
+  [
+   77,
+   "Comercial Bajío 077"
+  ],
+  [
+   94,
+   "Distribuidora Azteca 094"
+  ],
+  [
+   126,
+   "Distribuidora Río 126"
+  ],
+  [
+   158,
+   "Planta Valle 158"
+  ],
+  [
+   176,
+   "Planta Azteca 176"
+  ]
+ ]
+}

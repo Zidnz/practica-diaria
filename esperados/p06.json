@@ -1,0 +1,87 @@
+{
+ "funcion": "imputar_mediana_grupo",
+ "casos": [
+  {
+   "args": [
+    {
+     "df": [
+      {
+       "zona": "A",
+       "consumo": 10.0
+      },
+      {
+       "zona": "A",
+       "consumo": null
+      },
+      {
+       "zona": "A",
+       "consumo": 14.0
+      },
+      {
+       "zona": "B",
+       "consumo": 30.0
+      },
+      {
+       "zona": "B",
+       "consumo": null
+      },
+      {
+       "zona": "B",
+       "consumo": 20.0
+      },
+      {
+       "zona": "B",
+       "consumo": 26.0
+      },
+      {
+       "zona": "C",
+       "consumo": null
+      }
+     ]
+    },
+    "zona",
+    "consumo"
+   ],
+   "esperado": {
+    "columnas": [
+     "zona",
+     "consumo"
+    ],
+    "df": [
+     {
+      "zona": "A",
+      "consumo": 10.0
+     },
+     {
+      "zona": "A",
+      "consumo": 12.0
+     },
+     {
+      "zona": "A",
+      "consumo": 14.0
+     },
+     {
+      "zona": "B",
+      "consumo": 30.0
+     },
+     {
+      "zona": "B",
+      "consumo": 26.0
+     },
+     {
+      "zona": "B",
+      "consumo": 20.0
+     },
+     {
+      "zona": "B",
+      "consumo": 26.0
+     },
+     {
+      "zona": "C",
+      "consumo": 20.0
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "funcion": "pivote_ventas",
+ "casos": [
+  {
+   "args": [
+    {
+     "df": [
+      {
+       "region": "Norte",
+       "fecha": "2025-01-15",
+       "monto": 100
+      },
+      {
+       "region": "Sur",
+       "fecha": "2025-01-20",
+       "monto": 50
+      },
+      {
+       "region": "Norte",
+       "fecha": "2025-02-03",
+       "monto": 70
+      },
+      {
+       "region": "Centro",
+       "fecha": "2025-03-09",
+       "monto": 30
+      },
+      {
+       "region": "Norte",
+       "fecha": "2025-01-28",
+       "monto": 25
+      },
+      {
+       "region": "Sur",
+       "fecha": "2025-03-11",
+       "monto": 80
+      }
+     ]
+    }
+   ],
+   "esperado": {
+    "columnas": [
+     "region",
+     "2025-01",
+     "2025-02",
+     "2025-03"
+    ],
+    "df": [
+     {
+      "region": "Centro",
+      "2025-01": 0,
+      "2025-02": 0,
+      "2025-03": 30
+     },
+     {
+      "region": "Norte",
+      "2025-01": 125,
+      "2025-02": 70,
+      "2025-03": 0
+     },
+     {
+      "region": "Sur",
+      "2025-01": 50,
+      "2025-02": 0,
+      "2025-03": 80
+     }
+    ]
+   }
+  }
+ ]
+}

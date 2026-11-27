@@ -1,0 +1,243 @@
+{
+ "funcion": "promedio_movil",
+ "casos": [
+  {
+   "args": [
+    {
+     "df": [
+      {
+       "tienda": "B",
+       "fecha": "2025-03-10",
+       "ventas": 50
+      },
+      {
+       "tienda": "B",
+       "fecha": "2025-03-09",
+       "ventas": 57
+      },
+      {
+       "tienda": "B",
+       "fecha": "2025-03-08",
+       "ventas": 64
+      },
+      {
+       "tienda": "B",
+       "fecha": "2025-03-07",
+       "ventas": 71
+      },
+      {
+       "tienda": "B",
+       "fecha": "2025-03-06",
+       "ventas": 55
+      },
+      {
+       "tienda": "B",
+       "fecha": "2025-03-05",
+       "ventas": 62
+      },
+      {
+       "tienda": "B",
+       "fecha": "2025-03-04",
+       "ventas": 69
+      },
+      {
+       "tienda": "B",
+       "fecha": "2025-03-03",
+       "ventas": 53
+      },
+      {
+       "tienda": "B",
+       "fecha": "2025-03-02",
+       "ventas": 60
+      },
+      {
+       "tienda": "B",
+       "fecha": "2025-03-01",
+       "ventas": 67
+      },
+      {
+       "tienda": "A",
+       "fecha": "2025-03-10",
+       "ventas": 100
+      },
+      {
+       "tienda": "A",
+       "fecha": "2025-03-09",
+       "ventas": 107
+      },
+      {
+       "tienda": "A",
+       "fecha": "2025-03-08",
+       "ventas": 114
+      },
+      {
+       "tienda": "A",
+       "fecha": "2025-03-07",
+       "ventas": 121
+      },
+      {
+       "tienda": "A",
+       "fecha": "2025-03-06",
+       "ventas": 105
+      },
+      {
+       "tienda": "A",
+       "fecha": "2025-03-05",
+       "ventas": 112
+      },
+      {
+       "tienda": "A",
+       "fecha": "2025-03-04",
+       "ventas": 119
+      },
+      {
+       "tienda": "A",
+       "fecha": "2025-03-03",
+       "ventas": 103
+      },
+      {
+       "tienda": "A",
+       "fecha": "2025-03-02",
+       "ventas": 110
+      },
+      {
+       "tienda": "A",
+       "fecha": "2025-03-01",
+       "ventas": 117
+      }
+     ]
+    }
+   ],
+   "esperado": {
+    "columnas": [
+     "tienda",
+     "fecha",
+     "ventas",
+     "mm7"
+    ],
+    "df": [
+     {
+      "tienda": "A",
+      "fecha": "2025-03-01",
+      "ventas": 117,
+      "mm7": 117.0
+     },
+     {
+      "tienda": "A",
+      "fecha": "2025-03-02",
+      "ventas": 110,
+      "mm7": 113.5
+     },
+     {
+      "tienda": "A",
+      "fecha": "2025-03-03",
+      "ventas": 103,
+      "mm7": 110.0
+     },
+     {
+      "tienda": "A",
+      "fecha": "2025-03-04",
+      "ventas": 119,
+      "mm7": 112.25
+     },
+     {
+      "tienda": "A",
+      "fecha": "2025-03-05",
+      "ventas": 112,
+      "mm7": 112.2
+     },
+     {
+      "tienda": "A",
+      "fecha": "2025-03-06",
+      "ventas": 105,
+      "mm7": 111.0
+     },
+     {
+      "tienda": "A",
+      "fecha": "2025-03-07",
+      "ventas": 121,
+      "mm7": 112.43
+     },
+     {
+      "tienda": "A",
+      "fecha": "2025-03-08",
+      "ventas": 114,
+      "mm7": 112.0
+     },
+     {
+      "tienda": "A",
+      "fecha": "2025-03-09",
+      "ventas": 107,
+      "mm7": 111.57
+     },
+     {
+      "tienda": "A",
+      "fecha": "2025-03-10",
+      "ventas": 100,
+      "mm7": 111.14
+     },
+     {
+      "tienda": "B",
+      "fecha": "2025-03-01",
+      "ventas": 67,
+      "mm7": 67.0
+     },
+     {
+      "tienda": "B",
+      "fecha": "2025-03-02",
+      "ventas": 60,
+      "mm7": 63.5
+     },
+     {
+      "tienda": "B",
+      "fecha": "2025-03-03",
+      "ventas": 53,
+      "mm7": 60.0
+     },
+     {
+      "tienda": "B",
+      "fecha": "2025-03-04",
+      "ventas": 69,
+      "mm7": 62.25
+     },
+     {
+      "tienda": "B",
+      "fecha": "2025-03-05",
+      "ventas": 62,
+      "mm7": 62.2
+     },
+     {
+      "tienda": "B",
+      "fecha": "2025-03-06",
+      "ventas": 55,
+      "mm7": 61.0
+     },
+     {
+      "tienda": "B",
+      "fecha": "2025-03-07",
+      "ventas": 71,
+      "mm7": 62.43
+     },
+     {
+      "tienda": "B",
+      "fecha": "2025-03-08",
+      "ventas": 64,
+      "mm7": 62.0
+     },
+     {
+      "tienda": "B",
+      "fecha": "2025-03-09",
+      "ventas": 57,
+      "mm7": 61.57
+     },
+     {
+      "tienda": "B",
+      "fecha": "2025-03-10",
+      "ventas": 50,
+      "mm7": 61.14
+     }
+    ]
+   }
+  }
+ ]
+}
